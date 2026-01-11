@@ -1,0 +1,370 @@
+/*
+* Resets for various field types.
+*
+* Used in the basic.css front-end stylesheet and admin-theme.css.
+*/
+
+.gform_wrapper.gravity-theme fieldset, .gform_wrapper.gravity-theme legend {
+    background: none;
+    padding: 0;
+}
+
+.gform_wrapper.gravity-theme fieldset {
+    border: none;
+    display: block;
+    margin: 0;
+}
+
+.gform_wrapper.gravity-theme legend {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/**
+ Resets
+ */
+
+.gform-ul-reset {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.gform-text-input-reset, input.gform-text-input-reset, body[class*="avada"] input:not([type=radio]):not([type=checkbox]):not([type=submit]):not([type=button]):not([type=image]):not([type=file]).gform-text-input-reset {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    border-color: transparent;
+    font-family: inherit;
+    font-size: inherit;
+    outline: none;
+    padding: inherit;
+}
+
+
+/* Remove IE default password visibility toggle */
+
+::-ms-reveal {
+    display: none;
+}
+
+/**
+ Honeypot
+ */
+
+.gform_validation_container, .gform_wrapper.gravity-theme .gform_validation_container, body .gform_wrapper.gravity-theme .gform_validation_container, body .gform_wrapper.gravity-theme .gform_body .gform_fields .gfield.gform_validation_container, body .gform_wrapper.gravity-theme .gform_fields .gfield.gform_validation_container {
+    display: none !important;
+    position: absolute !important;
+    left: -9000px;
+}
+
+/*
+* Hide hidden fields.
+*
+* Used in the basic.css front-end stylesheet.
+*/
+
+.gform_wrapper.gravity-theme .gf_hide_ampm .gfield_time_ampm {
+    display: none !important;
+}
+
+.gform_wrapper.gravity-theme .gfield_visibility_hidden, .gform_wrapper.gravity-theme .gf_invisible {
+    visibility: hidden;
+    position: absolute;
+    left: -9999px;
+}
+
+.gform_wrapper.gravity-theme .gf_hide_charleft div.charleft {
+    display: none !important;
+}
+
+.gform_wrapper.gravity-theme .gform_hidden {
+    display: none;
+}
+
+/*
+* Hide screen reader text.
+*
+* Used in the basic.css front-end stylesheet.
+*/
+
+.gform_wrapper.gravity-theme .screen-reader-text, .gform_wrapper.gravity-theme .hidden_label .gfield_label, .gform_wrapper.gravity-theme .hidden_sub_label {
+    border: 0;
+    clip: rect(1px, 1px, 1px, 1px);
+    -webkit-clip-path: inset(50%);
+    clip-path: inset(50%);
+    height: 1px;
+    width: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    word-wrap: normal !important;
+}
+
+.gform_wrapper.gravity-theme button.screen-reader-text:focus {
+    border: 0;
+    clip: auto;
+    -webkit-clip-path: none;
+            clip-path: none;
+    height: auto;
+    margin: 0;
+    position: static !important;
+    width: auto;
+}
+
+@media only screen and (min-width: 641px) {
+    .gform_wrapper .gfield.gf_list_2col .gfield_checkbox, .gform_wrapper .gfield.gf_list_2col .gfield_radio {
+        display: -ms-grid;
+        display: grid;
+        -ms-grid-columns: (1fr) [ 2 ];
+        grid-template-columns: repeat( 2, 1fr );
+        grid-template-rows: repeat( auto-fill, auto );
+        grid-column-gap: 32px;
+    }
+
+    .gform_wrapper .gfield.gf_list_3col .gfield_checkbox, .gform_wrapper .gfield.gf_list_3col .gfield_radio {
+        display: -ms-grid;
+        display: grid;
+        -ms-grid-columns: (1fr) [ 3 ];
+        grid-template-columns: repeat( 3, 1fr );
+        grid-template-rows: repeat( auto-fill, auto );
+        grid-column-gap: 32px;
+    }
+
+    .gform_wrapper .gfield.gf_list_4col .gfield_checkbox, .gform_wrapper .gfield.gf_list_4col .gfield_radio {
+        display: -ms-grid;
+        display: grid;
+        -ms-grid-columns: (1fr) [ 4 ];
+        grid-template-columns: repeat( 4, 1fr );
+        grid-template-rows: repeat( auto-fill, auto );
+        grid-column-gap: 32px;
+    }
+
+    .gform_wrapper .gfield.gf_list_5col .gfield_checkbox, .gform_wrapper .gfield.gf_list_5col .gfield_radio {
+        display: -ms-grid;
+        display: grid;
+        -ms-grid-columns: (1fr) [ 5 ];
+        grid-template-columns: repeat( 5, 1fr );
+        grid-template-rows: repeat( auto-fill, auto );
+        grid-column-gap: 32px;
+    }
+
+    .gform_wrapper .gfield.gf_list_inline .gfield_checkbox, .gform_wrapper .gfield.gf_list_inline .gfield_radio {
+        display: block;
+    }
+
+    .gform_wrapper .gfield.gf_list_inline .gfield_checkbox .gchoice, .gform_wrapper .gfield.gf_list_inline .gfield_radio .gchoice {
+        display: inline-block;
+        padding-right: 16px;
+    }
+
+    .gform_wrapper .gf_list_2col_vertical .gfield_checkbox, .gform_wrapper .gf_list_2col_vertical .gfield_radio {
+        -moz-column-count: 2;
+        column-count: 2;
+        grid-column-gap: 32px;
+    }
+
+    .gform_wrapper .gf_list_3col_vertical .gfield_checkbox, .gform_wrapper .gf_list_3col_vertical .gfield_radio {
+        -moz-column-count: 3;
+        column-count: 3;
+        grid-column-gap: 32px;
+    }
+
+    .gform_wrapper .gf_list_4col_vertical .gfield_checkbox, .gform_wrapper .gf_list_4col_vertical .gfield_radio {
+        -moz-column-count: 4;
+        column-count: 4;
+        grid-column-gap: 32px;
+    }
+
+    .gform_wrapper .gf_list_5col_vertical .gfield_checkbox, .gform_wrapper .gf_list_5col_vertical .gfield_radio {
+        -moz-column-count: 5;
+        column-count: 5;
+        grid-column-gap: 32px;
+    }
+
+    .gform_wrapper .gfield.gf_list_height_25 .gfield_checkbox .gchoice, .gform_wrapper .gfield.gf_list_height_25 .gfield_radio .gchoice {
+        height: 25px;
+    }
+
+    .gform_wrapper .gfield.gf_list_height_50 .gfield_checkbox .gchoice, .gform_wrapper .gfield.gf_list_height_50 .gfield_radio .gchoice {
+        height: 50px;
+    }
+
+    .gform_wrapper .gfield.gf_list_height_75 .gfield_checkbox .gchoice, .gform_wrapper .gfield.gf_list_height_75 .gfield_radio .gchoice {
+        height: 75px;
+    }
+
+    .gform_wrapper .gfield.gf_list_height_100 .gfield_checkbox .gchoice, .gform_wrapper .gfield.gf_list_height_100 .gfield_radio .gchoice {
+        height: 100px;
+    }
+
+    .gform_wrapper .gfield.gf_list_height_125 .gfield_checkbox .gchoice, .gform_wrapper .gfield.gf_list_height_125 .gfield_radio .gchoice {
+        height: 125px;
+    }
+
+    .gform_wrapper .gfield.gf_list_height_150 .gfield_checkbox .gchoice, .gform_wrapper .gfield.gf_list_height_150 .gfield_radio .gchoice {
+        height: 150px;
+    }
+}
+
+/*
+* Form grid layout
+*
+* Used in the basic.css front-end stylesheet and editor.css.
+*/
+
+.gform_wrapper.gravity-theme * {
+    box-sizing: border-box;
+}
+
+.gform_wrapper.gravity-theme .gform_fields,
+.gform_wrapper.gravity-theme .gfield.multi .ginput_complex {
+    width: 100%;
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: (1fr 32px)[12];
+    grid-template-columns: repeat( 12, 1fr );
+    grid-template-rows: repeat( auto-fill, auto );
+}
+
+.gform_wrapper.gravity-theme .gfield {
+    grid-column: 1 / -1;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-full,
+.gform_wrapper.gravity-theme .address_line_1,
+.gform_wrapper.gravity-theme .address_line_2 {
+    -ms-grid-column-span: 12;
+    grid-column: span 12;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-eleven-twelfths {
+    -ms-grid-column-span: 11;
+    grid-column: span 11;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-five-sixths {
+    -ms-grid-column-span: 10;
+    grid-column: span 10;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-three-quarter {
+    -ms-grid-column-span: 9;
+    grid-column: span 9;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-two-thirds {
+    -ms-grid-column-span: 8;
+    grid-column: span 8;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-seven-twelfths {
+    -ms-grid-column-span: 7;
+    grid-column: span 7;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-half,
+.gform_wrapper.gravity-theme span.name_first,
+.gform_wrapper.gravity-theme span.name_last,
+.gform_wrapper.gravity-theme .address_city,
+.gform_wrapper.gravity-theme .address_state,
+.gform_wrapper.gravity-theme .address_zip,
+.gform_wrapper.gravity-theme .address_country {
+    -ms-grid-column-span: 6;
+    grid-column: span 6;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-five-twelfths {
+    -ms-grid-column-span: 5;
+    grid-column: span 5;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-third,
+.gform_wrapper.gravity-theme .gfield_time_hour,
+.gform_wrapper.gravity-theme .gfield_time_minute,
+.gform_wrapper.gravity-theme .gfield_time_ampm {
+    -ms-grid-column-span: 4;
+    grid-column: span 4;
+}
+
+.gform_wrapper.gravity-theme .gfield.gfield--width-quarter {
+    -ms-grid-column-span: 3;
+    grid-column: span 3;
+}
+
+.gform_wrapper.gravity-theme .hour_minute_colon {
+    display:none;
+}
+
+@media (max-width: 840px) {
+    .gform_wrapper.gravity-theme .gform_fields,
+    .gform_wrapper.gravity-theme .gfield.multi .ginput_complex {
+        grid-column-gap: 0;
+    }
+
+    .gform_wrapper.gravity-theme .gfield:not(.gfield--width-full),
+    .gform_wrapper.gravity-theme .gfield.multi .ginput_complex span,
+    .gform_wrapper.gravity-theme .gfield_time_ampm,
+    .gform_wrapper.gravity-theme .gfield_time_hour,
+    .gform_wrapper.gravity-theme .gfield_time_minute {
+        grid-column: 1 / -1;
+    }
+}
+
+.gform_wrapper.gravity-theme .gfield_list_header, .gform_wrapper.gravity-theme .gfield_list_group {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    margin-bottom: 8px;
+}
+
+.gform_wrapper.gravity-theme .gfield_list_group:last-child {
+    margin-bottom: 0;
+}
+
+.gform_wrapper.gravity-theme .gfield_header_item:last-child, .gform_wrapper.gravity-theme .gfield_list_icons {
+    width: 48px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gform_wrapper.gravity-theme .gfield_list_icons button {
+    font-size: 0;
+    background: transparent url('../../assets/images/GF/list-add.svg');
+    border: none;
+    width: 16px;
+    height: 16px;
+    opacity: 0.5;
+    padding: 0;
+    transition: opacity .5s ease-out;
+}
+
+.gform_wrapper.gravity-theme .gfield_list_icons button:hover, .gform_wrapper.gravity-theme .gfield_list_icons button:focus {
+    opacity: 1.0;
+    outline: none;
+}
+
+.gform_wrapper.gravity-theme .gfield_list_icons button.delete_list_item {
+    margin-left: 5px;
+    background-image: url('../../assets/images/GF/list-remove.svg');
+}
+
+.gform_wrapper.gravity-theme .gfield_header_item {
+    word-break: break-word;
+}
+
+.gform_wrapper.gravity-theme .gfield_header_item, .gform_wrapper.gravity-theme .gfield_list_group_item {
+    flex-grow: 1;
+    width: 0;
+}
+
+.gform_wrapper.gravity-theme .gfield_header_item + .gfield_header_item:not(:last-child), .gform_wrapper.gravity-theme .gfield_list_group_item + .gfield_list_group_item {
+    margin-left: 16px;
+}
+
+.gform_wrapper.gravity-theme .gfield_list_group_item input, .gform_wrapper.gravity-theme .gfield_list_group_item select {
+    width: 100%;
+}

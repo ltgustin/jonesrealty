@@ -1,0 +1,49 @@
+:root { 
+    // --color_primary: #1E4079;
+    // --color_secondary: #81BC09;
+    // --color_black: #000000;
+    // --color_white: #ffffff;
+    // --color_gray: #eeeeee;
+    // --color_gray_dark: #aaaaaa;
+}
+
+html {
+    font-size:62.5%;
+}
+
+body{
+    margin:0;
+    padding:$header_height_mobile 0 0 0;
+    color:$black;
+    font: normal #{rem(16)} / 1.65 $font;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+
+    @media (min-width: $md) {
+        padding:$header_height 0 0 0;
+    }
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: normal;
+    margin:0;
+    padding:0;
+    line-height:1.2;
+    font-family:$title;
+    color:$black;
+}
+p {
+    margin: 0 0 rem(10);
+}
+
+main.content-overflow {
+    overflow:hidden;
+}

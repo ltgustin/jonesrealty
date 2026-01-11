@@ -1,0 +1,52 @@
+// grid
+$xs: 480px; // 480
+$sm: 768px; // 768
+$sm-max: 767px;
+$md: 1024px; // 1024
+$lg: 1300px; // 1200
+$xl: 1500px; // 1400
+
+$gutter-width: 4rem;
+$outer-margin: 4rem;
+// $gutter-compensation: -0.5rem;
+$half-gutter-width: 2rem;
+$container-sm: calc(76.8rem + #{$gutter-width});
+$container-md: calc(#{$md} + #{$gutter-width});
+$container-lg: calc(#{$lg} + #{$gutter-width});
+$container-xl: calc(#{$xl} + #{$gutter-width});
+
+$header_height_mobile:126px;
+$header_height:126px;
+
+// Colors
+$black: var(--color_black);
+$white: var(--color_white);
+$gray: var(--color_gray);
+$gray_rgb: var(--color_gray_rgb);
+$grey: $gray;
+$gray_dark: var(--color_gray_dark);
+$grey_dark: $gray_dark;
+$primary: var(--color_primary);
+$primary_rgb: var(--color_primary_rgb);
+$secondary: var(--color_secondary);
+$secondary_rgb: var(--color_secondary_rgb);
+
+// Fonts
+$fs: 16;
+$icon: 'cws';
+
+$light: 300;
+$regular: 400;
+$bold: 600;
+
+$font: "Roboto", sans-serif;
+$title: "DM Serif Display", serif;
+
+// Social Colors
+$facebook: #3b5998;
+$twitter: #00b6f1;
+$youtube: #ff0000;
+$instagrammagenta: #c32aa3;
+$pinterest: #cb2027;
+$googleplus: #df4a32;
+$linkedin: #007bb6;

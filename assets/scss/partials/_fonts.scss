@@ -1,0 +1,49 @@
+@font-face {
+  font-family: 'cws';
+  src: url('../../assets/fonts/cws.eot?70211977');
+  src: url('../../assets/fonts/cws.eot?70211977#iefix') format('embedded-opentype'),
+       url('../../assets/fonts/cws.woff2?70211977') format('woff2'),
+       url('../../assets/fonts/cws.woff?70211977') format('woff'),
+       url('../../assets/fonts/cws.ttf?70211977') format('truetype'),
+       url('../../assets/fonts/cws.svg?70211977#cws') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+ 
+ [class^="icon-"]:before, [class*=" icon-"]:before {
+  font-family: "cws";
+  font-style: normal;
+  font-weight: normal;
+  speak: none;
+ 
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  margin-right: .2em;
+  text-align: center;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1em;
+  margin-left: .2em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+ 
+.icon-left-open-big:before { content: '\3c'; } /* '&lt;' */
+.icon-right-open-big:before { content: '\3e'; } /* '&gt;' */
+.icon-mail:before { content: '\45'; } /* 'E' */
+.icon-facebook:before { content: '\46'; } /* 'F' */
+.icon-google:before { content: '\47'; } /* 'G' */
+.icon-instagram:before { content: '\49'; } /* 'I' */
+.icon-linkedin:before { content: '\4c'; } /* 'L' */
+.icon-pinterest:before { content: '\50'; } /* 'P' */
+.icon-export:before { content: '\53'; } /* 'S' */
+.icon-twitter:before { content: '\54'; } /* 'T' */
+.icon-up:before { content: '\55'; } /* 'U' */
+.icon-cancel:before { content: '\58'; } /* 'X' */
+.icon-youtube:before { content: '\59'; } /* 'Y' */
+.icon-search:before { content: '\73'; } /* 's' */
+.icon-youtube-play:before { content: '\79'; } /* 'y' */
+.icon-down:before { content: '\e802'; } /* '' */
+.icon-upload:before { content: '\e804'; } /* '' */
+.icon-plus:before { content: '\e820'; } /* '' */

@@ -1,0 +1,114 @@
+.wp-block-cover, .wp-block-cover-image {
+    height:auto;
+}
+
+.entry-content {
+    .hero {
+        padding:rem(20) 0;
+        display:flex;
+        align-items:center;
+
+        h1 {
+            font-size:clam(4rem, 6rem);
+        }
+
+        @media(min-width:$md) {
+            height:85dvh;
+            padding:0;
+        }
+
+        .hero-inner {
+            display: flex;
+            justify-content: flex-start;
+            position: relative;
+            z-index: 2;
+        }
+
+        .content {
+            background: white;
+            padding: clam(2.5rem, 5rem);
+            border-radius: rem(20);
+            width: 100%;
+
+            @media(min-width:$md) {
+                width: 50%;
+            }
+        }
+
+        .hero-bg {
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+
+            @media(min-width:$md) {
+                width: 60%;
+                border-radius: rem(20) 0 0 rem(20);
+            }
+
+            img {
+                object-fit: cover;
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+
+    .ctas {
+        display:flex;
+        gap:clam(3rem,6rem);
+        flex-wrap:wrap;
+        max-width:calc(1400px + 4rem);
+
+        @media(min-width:$md) {
+            flex-wrap:nowrap;
+        }
+
+        .cta {
+            background:#F7FAF9;
+            padding:clam(2rem,3rem);
+            border-radius:rem(20);
+            width:100%;
+            text-align:center;
+            align-self:flex-start;
+            min-height:rem(430);
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+        }
+
+        img {
+            width:70%;
+            max-width:rem(118);
+            margin:0 auto rem(20) auto;
+        }
+
+        h2 {
+            font-size:clam(2.4rem,3.3rem);
+            margin-bottom:rem(25);
+            color:$primary;
+        }
+
+        h3 {
+            font-size:clam(2rem,2.2rem);
+            margin-bottom:rem(5);
+            font-weight:$bold;
+            font-family:$font;
+        }
+
+        p {
+            margin-top:clam(1rem,1.5rem);
+        }
+
+        @media(min-width:$md) {
+            .cta:nth-of-type(2n) {
+                margin-top:clam(3rem,5rem);
+            }
+        }
+    }
+}

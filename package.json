@@ -1,0 +1,32 @@
+{
+    "name": "CWS",
+    "version": "1.0.0",
+    "description": "Gulp packages for WP theme development",
+    "main": "gulpfile.js",
+    "browserslist": [
+        "last 3 versions",
+        "IE 11",
+        "iOS >= 9",
+        "Safari >= 9"
+    ],
+    "devDependencies": {
+        "@babel/core": "^7.7.2",
+        "@babel/preset-env": "^7.7.1",
+        "autoprefixer": "^9.7.0",
+        "browser-sync": "^2.26.7",
+        "cssnano": "^4.1.10",
+        "gulp": "^4.0.2",
+        "gulp-babel": "^8.0.0",
+        "gulp-cli": "^2.3.0",
+        "gulp-concat": "^2.6.1",
+        "gulp-notify": "^4.0.0",
+        "gulp-plumber": "^1.2.1",
+        "gulp-postcss": "^8.0.0",
+        "gulp-sass": "^5.1.0",
+        "gulp-sourcemaps": "^2.6.5",
+        "gulp-uglify": "^3.0.2",
+        "gulp-util": "^3.0.8",
+        "postcss-scss": "^4.0.6",
+        "sass": "^1.69.0"
+    }
+}

@@ -1,0 +1,118 @@
+@use "sass:math";
+@use "sass:string";
+
+@function rem($pixels) {
+    @return ($pixels / 10)+rem;
+}
+
+@function clam($min, $max) {
+    // Convert the viewport sizes to rem
+    $min-vw: 32; // 320px
+    $max-vw: 140; // 1400px
+    
+    // Convert rem values to numbers by removing 'rem' and converting to number
+    $min-value: strip-unit($min);
+    $max-value: strip-unit($max);
+    
+    // Calculate the slope
+    $slope: math.div($max-value - $min-value, $max-vw - $min-vw);
+    
+    // Calculate the y-intercept
+    $y-intercept: $min-value - ($slope * $min-vw);
+    
+    // Return the clamp function with calculated values
+    @return clamp(#{$min}, #{$slope * 100}vw + #{$y-intercept}rem, #{$max});
+}
+
+// Helper function if number.strip-unit is not available
+@function strip-unit($number) {
+    @if type-of($number) == 'number' and not unitless($number) {
+        @return math.div($number, ($number * 0 + 1));
+    }
+    @return $number;
+}
+
+%container {
+    max-width: $container-lg;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    padding: 0 rem(20);
+
+    &.wide {
+        max-width: $container-xl;
+    }
+}
+
+.container {
+    @extend %container;
+    margin: 0 auto;
+    padding: 0 rem(15);
+}
+
+%btn {
+    border:0;
+    background:$primary;
+    color:white;
+    padding:rem(10) rem(30);
+    font-size:rem(22);
+    font-family:$title;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    outline:0;
+    border-radius:rem(5);
+    text-decoration:none;
+    transition:all 350ms ease-in-out;
+
+    &:hover,
+    &:focus {
+        background:$black;
+    }
+
+    @media(min-width:$lg) {
+        min-width:rem(230);
+    }
+}
+
+.btn {
+    @extend %btn;
+}
+
+%icon {
+    font-family:$icon;
+}
+
+.skip-to-content {
+    position:fixed !important;
+    top:5px;
+    right:5px;
+    transform:translateX(200%);
+    border:2px solid #fff;
+    color:#fff;
+    background:rgba(#000,0.9);
+    padding:5px 10px;
+    z-index:3000;
+
+    &:focus {
+        transform:translateX(0%);
+    }
+}
+
+// use this to visually hide things 
+// (i.e. form labels - shouldn't be "display:none" for accessibility reasons)
+%hidden {
+    clip:rect(1px, 1px, 1px, 1px);
+    clip-path:inset(50%);
+    height:1px;
+    width:1px;
+    margin:-1px;
+    overflow:hidden;
+    padding:0;
+    position:absolute;
+}
+
+.hide-me {
+    @extend %hidden;
+}
